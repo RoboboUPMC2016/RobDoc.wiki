@@ -12,7 +12,7 @@ To download the latest version of the framework [Click Here](https://github.com/
 Since RobDev is a Java framework, we recommend usage of a IDE as [Eclipse](https://eclipse.org/downloads/) although a simple text editor can be sufficient.
 A behavior is actually a basic Java class contained in a single file. This file **must** respect conventions below:
 * File name respects the pattern *.java
-* The class implements interface robdev.Behavior
+* The main class implements interface robdev.Behavior
 
 Basically a behavior respects this template:
 
