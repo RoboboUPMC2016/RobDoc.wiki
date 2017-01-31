@@ -1,5 +1,5 @@
-# Robhub social network user guide
-** 
+# RobHub, social network user guide
+
 ## **Summary**
 ###  1. Introduction
 ###  2. Connection interface
