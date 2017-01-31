@@ -16,5 +16,5 @@ RodDev is a Java framework allowing anyone to create basic robot behaviors.  The
 
 ###  3. Creating a Behavior
 
-Since RobDev is a Java framework, we recommend usage of a IDE as [Eclipse]{https://eclipse.org/downloads/} although a simple text editor can be sufficient.
+Since RobDev is a Java framework, we recommend usage of a IDE as [Eclipse](https://eclipse.org/downloads/) although a simple text editor can be sufficient.  
 A behavior is actually a basic Java class contained in a single file *.java .
