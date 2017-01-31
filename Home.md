@@ -1,1 +1,4 @@
-Welcome to the RobDoc wiki! It contains user guides related to the software suite "ROBOBO"
+Welcome to the RobDoc wiki! 
+
+It contains user guides related to the software suite "ROBOBO"
+
