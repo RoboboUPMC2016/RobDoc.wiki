@@ -14,7 +14,7 @@ A behavior is actually a basic Java class contained in a single file. This file 
 * File name follows the pattern *.java
 * The main class implements interface robdev.Behavior
 
-Basically a behavior respects this template:
+Basically a behavior follows this template:
 
 ```java
 import robdev.*;
@@ -28,8 +28,6 @@ public class MyBehavior implements Behavior {
 
 }
 ```
-
-
 
 ###  4. Handling Events Using "When" Instruction
 ###  5. Testing a Behavior
