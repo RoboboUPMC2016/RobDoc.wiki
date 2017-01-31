@@ -3,10 +3,10 @@
 ## **Summary**
 ###  1. Introduction
 ###  2. Downloading RobDev
-###  2. Creating a Behavior
-###  3. Handling Events Using "When" Instruction
-###  4. Testing a Behavior
-###  5. Using Java Features in Behaviors
+###  3. Creating a Behavior
+###  4. Handling Events Using "When" Instruction
+###  5. Testing a Behavior
+###  6. Using Java Features in Behaviors
 
 ###  1. Introduction
 
