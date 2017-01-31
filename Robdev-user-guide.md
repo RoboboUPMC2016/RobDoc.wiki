@@ -1,5 +1,5 @@
-# RobDev, Robot Behavior Framework
-** 
+# RobDev, framework user guide
+
 ## **Summary**
 ###  1. Introduction
 ###  2. Creating a Behavior
