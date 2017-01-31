@@ -1,12 +1,5 @@
 # RobDev, framework user guide
 
-## **Summary**
-###  1. Introduction
-###  2. Creating a Behavior
-###  3. Handling Events Using "When" Instruction
-###  4. Testing a Behavior
-###  5. Using Java Features in Behaviors
-
 ###  1. Introduction
 
 RodDev is a Java framework allowing anyone to create basic robot behaviors.  The framework has been created as part of the student project "Rob".
@@ -35,6 +28,7 @@ public class MyBehavior implements Behavior {
 
 }
 ```
+
 
 
 ###  4. Handling Events Using "When" Instruction
