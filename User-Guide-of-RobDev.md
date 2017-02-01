@@ -1,4 +1,4 @@
-# RobDev, framework user guide
+# RobDev, a framework to create robot behaviors
 
 ###  1. Introduction
 
