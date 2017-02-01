@@ -4,7 +4,7 @@
 
 RodDev is a Java framework allowing anyone to create basic robot behaviors.  The framework has been created as part of the student project "Rob".
 
-For download the latest version of the framework [click here!](https://github.com/RoboboUPMC2016/RobDev/raw/master/dist/RobDev.jar)
+For downloading the latest version of the framework [click here!](https://github.com/RoboboUPMC2016/RobDev/raw/master/dist/RobDev.jar)
 
 
 ###  2. Create a Behavior
