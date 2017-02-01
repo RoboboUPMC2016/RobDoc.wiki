@@ -29,11 +29,29 @@ public class MyBehavior implements Behavior {
 }
 ```
 
-where method ```run``` contains the behavior definition. This method can be seen like the ```main``` method of a standard java program. Note that a behavior has to be read like a sequence of instructions.
+where method ```run``` contains the behavior definition. This method can be seen as the ```main``` method of a standard java program. Note that a behavior has to be read like a sequence of instructions.
 
 ###  3. Basics Actions
 ###  4. Handling Events Using "When" Instruction
 ###  5. Test a Behavior
 ###  6. Using Java Features in Behaviors
 
-For create 
+For creating complex behaviors you can use java features like variable declaration, loop, method definition ...
+
+```java
+public class CounterBehavior implements Behavior {
+	
+
+	public void run(Actions actions) {
+		count(actions);
+	}
+	
+	private void count(Actions actions){
+		for(int i=0; i<10; i++){
+			actions.speak(i);
+		}
+	}
+
+
+}
+```
