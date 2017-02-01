@@ -1,4 +1,4 @@
-# RobHub, social network user guide
+# RobHub, Social Network for Behavior Sharing
 
 ## **Summary**
 ###  1. Introduction
