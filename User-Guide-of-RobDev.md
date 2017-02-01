@@ -4,10 +4,10 @@
 
 RodDev is a Java framework allowing anyone to create basic robot behaviors.  The framework has been created as part of the student project "Rob".
 
-To download the latest version of the framework [click here!](https://github.com/RoboboUPMC2016/RobDev/raw/master/dist/RobDev.jar)
+For download the latest version of the framework [click here!](https://github.com/RoboboUPMC2016/RobDev/raw/master/dist/RobDev.jar)
 
 
-###  2. Creating a Behavior
+###  2. Create a Behavior
 
 Since RobDev is a Java framework, we recommend usage of a IDE as [Eclipse](https://eclipse.org/downloads/) although a simple text editor can be sufficient.
 A behavior is actually a basic Java class contained in a single file. This file **must** follow conventions below:
@@ -29,6 +29,11 @@ public class MyBehavior implements Behavior {
 }
 ```
 
+where method ```run``` contains the behavior definition. This method can be seen like the ```main``` method of a standard java program. Note that a behavior has to be read like a sequence of instructions.
+
+###  3. Basics Actions
 ###  4. Handling Events Using "When" Instruction
-###  5. Testing a Behavior
+###  5. Test a Behavior
 ###  6. Using Java Features in Behaviors
+
+For create 
