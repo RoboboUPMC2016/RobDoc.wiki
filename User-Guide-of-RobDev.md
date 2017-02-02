@@ -57,6 +57,9 @@ public class UnstoppableBehavior implements Behavior{
 ``` 
 
 ###  5. Testing a Behavior
+
+If you are a [ROBOBO](http://theroboboproject.com/) owner, you can test your behavior on your smartphone, via the application RobApp.
+
 ###  6. Using Java Features in Behaviors
 
 For creating complex behaviors you can use java features (variable declaration, loop, method definition, ...)
