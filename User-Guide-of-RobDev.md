@@ -34,6 +34,28 @@ This method can be seen as the ```main``` method of a standard java program. Not
 
 ###  3. Basics Actions
 ###  4. Handling Events Using "When" Instruction
+
+You can create responsive behaviors using the instruction ```Actions.when(Event event, Runnable fun)```
+
+```java
+public class UnstoppableBehavior implements Behavior{
+
+	public void run(final Actions action) {
+
+		action.when(Event.SHOCK_DETECTED, () -> { avoidObstacle(action); });
+
+		while(true)
+			action.moveForward(1);
+
+	}
+
+	private void avoidObstacle(Actions action){
+		action.turnLeft();
+	}
+
+}
+``` 
+
 ###  5. Testing a Behavior
 ###  6. Using Java Features in Behaviors
 
@@ -54,5 +76,4 @@ public class CounterBehavior implements Behavior {
 	}
 
 
-}
-```
+}```
