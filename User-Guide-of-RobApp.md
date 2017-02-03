@@ -87,6 +87,8 @@ on RobHub. After you will choose a behavior, which is interesting and download i
 
 <b>When the message "behavior downloaded" is displayed it's finish.</b>
 
+Thre a search bar up on the screen you can use it in order to filter the behaviors list.
+
 Congratulations, you downloaded a behavior.
 
 ### 4. Import a behavior
