@@ -12,11 +12,13 @@
 
 ###  1. Introduction
 
-The purpose of this document is to describe the use of the application. Through this document will learn how to use the application RobApp. RobApp's objectives are to execute some behaviors on a smartphone in order to drive a robot using the Bluetooth communication. The application provides several features.  The users can launch and stop a behavior. They can download behavior from the social network [RobHub](https://github.com/RoboboUPMC2016/RobHub) but also import  behaviors without using RobApp. In the next parts we will explain how users can do all of this.  
+The purpose of this document is to describe the use of the application. Through this document will learn how to use RobApp. The first objective of RobApp is to execute some behaviors on a smartphone in order to drive a robot using the Bluetooth communication. You will manage your behaviors, launch, stop and remove it. You will also can download behaviors from the social network [RobHub](https://github.com/RoboboUPMC2016/RobHub). For more cumfort you will be able to import  behaviors without using RobHub. The application provides a way to reach RobHub, and to share and consult content about behaviors. 
+In next parts we will explain how users can do all of this. If you want to completly use the applictation your smartphone need to allow the bluetooth and the internet connexion.
+You can consult the manuel of developpers for RobApp [here](https://github.com/RoboboUPMC2016/RobApp/wiki).
 
 ### 2. Launch a behavior
 
-Users can launch a behavior quite simply,  in the following parts you will know to do it.
+Users can launch a behavior quite simply there are several step to do it. You need to connecte the application to robot and to select your behavior.
 
 #### A. Connection to the robot
 
@@ -24,7 +26,7 @@ Before launching the application, you have to connect your smartphone to the rob
 After that you can launch the application.
 
 
-Click on the button in the upper left corner to display the application menu.
+<p style="position:absolute;left:50%;top:50%;"><b>Click on the button in the upper left corner to display the application menu.</b><p>
 
 <img src="https://cloud.githubusercontent.com/assets/13098048/22574036/8f8b3b94-e9ac-11e6-9fd7-5626af15b025.png" width="40%" height="40%">
 
