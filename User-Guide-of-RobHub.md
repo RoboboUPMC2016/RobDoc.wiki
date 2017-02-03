@@ -57,21 +57,21 @@ For the various button at the top of the page:
 
 After clicking on the icon of a behavior of choice, one finds a detailed description on this behavior:
 
-####   A. Java code of behavour
+####   A. Java code of behavior
 
-![codejava](https://cloud.githubusercontent.com/assets/22613169/22176702/15db4cd8-e008-11e6-95da-12a8cf95e377.png)
+![codejava](https://cloud.githubusercontent.com/assets/10775422/22578831/eec6ff70-e9cb-11e6-90bb-d0087a517152.png)
 
 This interface gives the java code that can be downloaded with two .java or .dex extension depending on your needs.
 
 ####   B. Video of behavour
 
-![page de comportementvideos](https://cloud.githubusercontent.com/assets/22613169/22176764/0e09d9c4-e009-11e6-8e69-44c327f33f5d.png)
+![page de comportementvideos](https://cloud.githubusercontent.com/assets/10775422/22578858/12155210-e9cc-11e6-8d9d-49e63e7d7a25.png)
 
 This interface allows to see the videos relative to the behavior.
 
 ####   C. The QR code of behavour
 
-![pade de comportementqrcode](https://cloud.githubusercontent.com/assets/22613169/22176801/d136bf16-e009-11e6-90d3-d008b9259d99.png)
+![pade de comportementqrcode](https://cloud.githubusercontent.com/assets/10775422/22578868/2a03d4dc-e9cc-11e6-9b3a-0709fea6c077.png)
 
 This interface allows to have the behavior QRcode.
 
