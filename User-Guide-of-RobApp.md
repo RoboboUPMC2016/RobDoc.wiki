@@ -28,7 +28,7 @@ After that you can launch the application.
 
 <p style="position:absolute;left:10em;"><b>Click on the button in the upper left corner to display the application menu.</b><p>
 
-<img src="https://cloud.githubusercontent.com/assets/13098048/22574036/8f8b3b94-e9ac-11e6-9fd7-5626af15b025.png" width="40%" height="40%">
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574211/d7728524-e9ad-11e6-8542-546a2b9ca00c.png" width="40%" height="40%">
 
 Click on the menu button Bluetooth and a dialog box will be displayed.
 
@@ -45,7 +45,7 @@ Wait a few seconds and the application will be connected to your device.
 When you are connected to your robot click on the upper left corner for displaying the menu.
 
 
-<img src="https://cloud.githubusercontent.com/assets/13098048/22574036/8f8b3b94-e9ac-11e6-9fd7-5626af15b025.png" width="40%" height="40%">
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574211/d7728524-e9ad-11e6-8542-546a2b9ca00c.png" width="40%" height="40%">
 
 
 Click on the button behaviors and a dialog box to select the behavior will be shown.
@@ -73,7 +73,7 @@ Users can download all the behaviors present on RobHub.
 
 First, click on the upper left corner in order to display the menu.
 
-<img src="https://cloud.githubusercontent.com/assets/13098048/22574036/8f8b3b94-e9ac-11e6-9fd7-5626af15b025.png" width="40%" height="40%">
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574211/d7728524-e9ad-11e6-8542-546a2b9ca00c.png" width="40%" height="40%">
 
 Click on the button "download" and the list of all available behaviors will be displayed.
 
@@ -93,7 +93,7 @@ You can importe a behavior, which is on the smartphone.
 
 Click on the upper left corner to display the menu.
 
-<img src="https://cloud.githubusercontent.com/assets/13098048/22574036/8f8b3b94-e9ac-11e6-9fd7-5626af15b025.png" width="40%" height="40%">
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574211/d7728524-e9ad-11e6-8542-546a2b9ca00c.png" width="40%" height="40%">
 
 Click on the button "import" and you will show the file explorer.
 
@@ -109,7 +109,7 @@ Click on a folder to open it and perform a long click on a file to download it.
 Click on the upper left corner to display the menu.
 
 
-<img src="https://cloud.githubusercontent.com/assets/13098048/22574036/8f8b3b94-e9ac-11e6-9fd7-5626af15b025.png" width="40%" height="40%">
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574211/d7728524-e9ad-11e6-8542-546a2b9ca00c.png" width="40%" height="40%">
 
 Click on the button "delete" and a dialog box will be shown for choosing a behavior.
 
@@ -126,7 +126,7 @@ After that the behavior will be deleted
 
 Click on the upper left corner to display the menu.
 
-<img src="https://cloud.githubusercontent.com/assets/13098048/22574036/8f8b3b94-e9ac-11e6-9fd7-5626af15b025.png" width="40%" height="40%">
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574211/d7728524-e9ad-11e6-8542-546a2b9ca00c.png" width="40%" height="40%">
 
 Click on the button share and the QRCode will be displayed. 
 
@@ -138,3 +138,4 @@ If you scan the QRCode you will be redirected on RobHub. You will reach the page
 <img src="https://cloud.githubusercontent.com/assets/13098048/22574146/6a5d18b4-e9ad-11e6-9153-4561ac528567.png" width="40%" height="40%">
 
 
+You know how to use the application, Congratulations. We hope you will enjoy your experience.
