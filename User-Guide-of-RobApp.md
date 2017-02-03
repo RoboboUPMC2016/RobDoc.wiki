@@ -26,7 +26,7 @@ Before launching the application, you have to connect your smartphone to the rob
 After that you can launch the application.
 
 
-<p style="position:absolute;left:50%;top:50%;"><b>Click on the button in the upper left corner to display the application menu.</b><p>
+<p style="position:absolute;left:10em;"><b>Click on the button in the upper left corner to display the application menu.</b><p>
 
 <img src="https://cloud.githubusercontent.com/assets/13098048/22574036/8f8b3b94-e9ac-11e6-9fd7-5626af15b025.png" width="40%" height="40%">
 
@@ -36,7 +36,7 @@ Click on the menu button Bluetooth and a dialog box will be displayed.
 
 Select your Bluetooth device.
 
-<img src="https://cloud.githubusercontent.com/assets/13098048/22574079/e3974174-e9ac-11e6-81ca-e541092671ed.png" width="40%" height="40%">
+<img src="https://cloud.githubusercontent.com/assets/13098048/22575252/a07fc976-e9b4-11e6-9c6e-ab046097e358.png" width="40%" height="40%">
 
 Wait a few seconds and the application will be connected to your device.
 
