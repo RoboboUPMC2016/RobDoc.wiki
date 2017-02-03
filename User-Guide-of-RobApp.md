@@ -12,7 +12,7 @@
 
 ###  1. Introduction
 
-The purpose of this document is to describe the use of the application. Through this document will learn how to use the application RobApp. RobApp's objectives are to execute some behaviors on a smartphone in order to drive a robot using the Bluetooth communication. The application provides several features.  The users can launch and stop a behavior. They can download behavior from the social network [RobHub | https://github.com/RoboboUPMC2016/RobHub] but also import  behaviors without using RobApp. In the next parts we will explain how users can do all of this.  
+The purpose of this document is to describe the use of the application. Through this document will learn how to use the application RobApp. RobApp's objectives are to execute some behaviors on a smartphone in order to drive a robot using the Bluetooth communication. The application provides several features.  The users can launch and stop a behavior. They can download behavior from the social network [RobHub](https://github.com/RoboboUPMC2016/RobHub) but also import  behaviors without using RobApp. In the next parts we will explain how users can do all of this.  
 
 ### 2. Launch a behavior
 
