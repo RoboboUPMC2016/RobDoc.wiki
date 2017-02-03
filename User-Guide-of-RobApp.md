@@ -2,3 +2,137 @@
 
 ## **Summary**
 ###  1. Introduction
+### 2. Launch a behavior
+#### A. Connection to the robot
+#### B. Behavior Execution
+### 3. Download a behavior
+### 4. Import a behavior
+### 5. Remove a behavior
+### 6. Share on RobHub
+
+###  1. Introduction
+
+The purpose of this document is to describe the use of the application. Through this document will learn how to use the application RobApp. RobApp's objectives are to execute some behaviors on a smartphone in order to drive a robot using the Bluetooth communication. The application provides several features.  The users can launch and stop a behavior. They can download behavior from the social network [RobHub | https://github.com/RoboboUPMC2016/RobHub] but also import  behaviors without using RobApp. In the next parts we will explain how users can do all of this.  
+
+### 2. Launch a behavior
+
+Users can launch a behavior quite simply,  in the following parts you will know to do it.
+
+#### A. Connection to the robot
+
+Before launching the application, you have to connect your smartphone to the robot using Android parameters.
+After that you can launch the application.
+
+
+Click on the button in the upper left corner to display the application menu.
+
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574036/8f8b3b94-e9ac-11e6-9fd7-5626af15b025.png" width="40%" height="40%">
+
+Click on the menu button Bluetooth and a dialog box will be displayed.
+
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574112/29a6abb4-e9ad-11e6-9f5e-7da029ee109e.png" width="40%" height="40%">
+
+Select your Bluetooth device.
+
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574079/e3974174-e9ac-11e6-81ca-e541092671ed.png" width="40%" height="40%">
+
+Wait a few seconds and the application will be connected to your device.
+
+#### B. Behavior Execution
+
+When you are connected to your robot click on the upper left corner for displaying the menu.
+
+
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574036/8f8b3b94-e9ac-11e6-9fd7-5626af15b025.png" width="40%" height="40%">
+
+
+Click on the button behaviors and a dialog box to select the behavior will be shown.
+
+
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574112/29a6abb4-e9ad-11e6-9f5e-7da029ee109e.png" width="40%" height="40%">
+
+
+Select your behavior and the screen for launching the behavior will be displayed.
+
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574158/7f2ad6aa-e9ad-11e6-857f-31458728ad99.png" width="40%" height="40%">
+
+
+Click on the button start. A dialog box is displayed click on the button start for starting the behavior right now, or let the counter reach 0.
+
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574211/d7728524-e9ad-11e6-8542-546a2b9ca00c.png" width="40%" height="40%">
+
+
+Congratulations, you started the behavior.
+ You can stop the behavior by clicking on the same button.
+
+### 3. Download a behavior
+
+Users can download all the behaviors present on RobHub.
+
+First, click on the upper left corner in order to display the menu.
+
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574036/8f8b3b94-e9ac-11e6-9fd7-5626af15b025.png" width="40%" height="40%">
+
+Click on the button "download" and the list of all available behaviors will be displayed.
+
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574112/29a6abb4-e9ad-11e6-9f5e-7da029ee109e.png" width="40%" height="40%">
+
+Just perform a long click on the behavior of your choice.
+
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574259/284710d2-e9ae-11e6-8cb8-b18a9cb2cec5.png" width="40%" height="40%">
+
+When the message "behavior downloaded" is displayed it's finish.
+
+Congratulations, you downloaded a behavior.
+
+### 4. Import a behavior
+
+You can importe a behavior, which is on the smartphone.
+
+Click on the upper left corner to display the menu.
+
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574036/8f8b3b94-e9ac-11e6-9fd7-5626af15b025.png" width="40%" height="40%">
+
+Click on the button "import" and you will show the file explorer.
+
+
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574112/29a6abb4-e9ad-11e6-9f5e-7da029ee109e.png" width="40%" height="40%">
+
+Click on a folder to open it and perform a long click on a file to download it.
+
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574268/41c62f2a-e9ae-11e6-93ce-97ce56da4367.png" width="40%" height="40%">
+
+### 5. Remove a behavior
+
+Click on the upper left corner to display the menu.
+
+
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574036/8f8b3b94-e9ac-11e6-9fd7-5626af15b025.png" width="40%" height="40%">
+
+Click on the button "delete" and a dialog box will be shown for choosing a behavior.
+
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574112/29a6abb4-e9ad-11e6-9f5e-7da029ee109e.png" width="40%" height="40%">
+
+Click on the behavior that you want to delete.
+
+
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574158/7f2ad6aa-e9ad-11e6-857f-31458728ad99.png" width="40%" height="40%">
+
+After that the behavior will be deleted
+
+### 6. Share on RobHub
+
+Click on the upper left corner to display the menu.
+
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574036/8f8b3b94-e9ac-11e6-9fd7-5626af15b025.png" width="40%" height="40%">
+
+Click on the button share and the QRCode will be displayed. 
+
+
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574112/29a6abb4-e9ad-11e6-9f5e-7da029ee109e.png" width="40%" height="40%">
+
+If you scan the QRCode you will be redirected on RobHub. You will reach the page of the selected behavior.
+
+<img src="https://cloud.githubusercontent.com/assets/13098048/22574146/6a5d18b4-e9ad-11e6-9153-4561ac528567.png" width="40%" height="40%">
+
+
