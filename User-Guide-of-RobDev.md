@@ -9,7 +9,7 @@ For downloading the latest version of the framework [click here!](https://github
 
 ###  2. Creating a Behavior
 
-Since RobDev is a Java framework, we recommend usage of a IDE as [Eclipse](https://eclipse.org/downloads/) although a simple text editor can be sufficient.
+Since RobDev is a Java framework, we recommend usage of an IDE as [Eclipse](https://eclipse.org/downloads/) although a simple text editor can be sufficient.
 A behavior is actually a basic Java class contained in a single file. This file **must** follow conventions below:
 * File name follows the pattern *.java
 * The main class implements interface robdev.Behavior
@@ -30,7 +30,7 @@ public class MyBehavior implements Behavior {
 ```
 
 where method ```run``` contains the behavior definition.  
-This method can be seen as the ```main``` method of a standard java program. Note that a behavior has to be read like a sequence of instructions.
+This method can be seen as the ```main``` method of a standard Java program. Note that a behavior has to be read like a sequence of instructions.
 
 ###  3. Basics Actions
 ###  4. Handling Events Using "When" Instruction
@@ -62,7 +62,7 @@ If you are a [ROBOBO](http://theroboboproject.com/) owner, you can test your beh
 
 ###  6. Using Java Features in Behaviors
 
-For creating complex behaviors you can use java features (variable declaration, loop, method definition, ...)
+For creating complex behaviors you can use Java features (variable declaration, loop, method definition, ...)
 
 ```java
 public class CounterBehavior implements Behavior {
