@@ -30,112 +30,119 @@ After that you can launch the application.
 
 <img src="https://cloud.githubusercontent.com/assets/13098048/22574211/d7728524-e9ad-11e6-8542-546a2b9ca00c.png" width="40%" height="40%">
 
-Click on the menu button Bluetooth and a dialog box will be displayed.
+<b>Click on the menu button Bluetooth and a dialog box will be displayed</b>.
 
 <img src="https://cloud.githubusercontent.com/assets/13098048/22574112/29a6abb4-e9ad-11e6-9f5e-7da029ee109e.png" width="40%" height="40%">
 
-Select your Bluetooth device.
+<b>Select your Bluetooth device.</b>
 
 <img src="https://cloud.githubusercontent.com/assets/13098048/22575252/a07fc976-e9b4-11e6-9c6e-ab046097e358.png" width="40%" height="40%">
 
-Wait a few seconds and the application will be connected to your device.
+<b>Wait a few seconds and the application will be connected to your device.</b>
 
 #### B. Behavior Execution
 
-When you are connected to your robot click on the upper left corner for displaying the menu.
+<b>When you are connected to your robot click on the upper left corner for displaying the menu.</b>
 
 
 <img src="https://cloud.githubusercontent.com/assets/13098048/22574211/d7728524-e9ad-11e6-8542-546a2b9ca00c.png" width="40%" height="40%">
 
 
-Click on the button behaviors and a dialog box to select the behavior will be shown.
+<b>Click on the button behaviors and a dialog box to select the behavior will be shown.</b>
 
 
 <img src="https://cloud.githubusercontent.com/assets/13098048/22574112/29a6abb4-e9ad-11e6-9f5e-7da029ee109e.png" width="40%" height="40%">
 
 
-Select your behavior and the screen for launching the behavior will be displayed.
+<b>Select your behavior and the screen for launching the behavior will be displayed.</b>
 
 <img src="https://cloud.githubusercontent.com/assets/13098048/22574158/7f2ad6aa-e9ad-11e6-857f-31458728ad99.png" width="40%" height="40%">
 
 
-Click on the button start. A dialog box is displayed click on the button start for starting the behavior right now, or let the counter reach 0.
+<b>Click on the button start. A dialog box is displayed click on the button start for starting the behavior right now, or let the counter reach 0.</b>
 
 <img src="https://cloud.githubusercontent.com/assets/13098048/22574211/d7728524-e9ad-11e6-8542-546a2b9ca00c.png" width="40%" height="40%">
 
 
-Congratulations, you started the behavior.
- You can stop the behavior by clicking on the same button.
+<b>Congratulations, you started the behavior.<b>
+<br>
+<b>You can stop the behavior by clicking on the same button.</b>
 
 ### 3. Download a behavior
 
-Users can download all the behaviors present on RobHub.
+The next feature is the download of behavior. The application will display all behaviors available 
+on RobHub. After you will choose a behavior, which is interesting and download it.
 
-First, click on the upper left corner in order to display the menu.
+<b>Click on the upper left corner in order to display the menu.</b>
 
 <img src="https://cloud.githubusercontent.com/assets/13098048/22574211/d7728524-e9ad-11e6-8542-546a2b9ca00c.png" width="40%" height="40%">
 
-Click on the button "download" and the list of all available behaviors will be displayed.
+<b>Click on the button "download" and the list of all available behaviors will be displayed.</b>
 
 <img src="https://cloud.githubusercontent.com/assets/13098048/22574112/29a6abb4-e9ad-11e6-9f5e-7da029ee109e.png" width="40%" height="40%">
 
-Just perform a long click on the behavior of your choice.
+<b>Just perform a long click on the behavior of your choice.</b>
 
 <img src="https://cloud.githubusercontent.com/assets/13098048/22574259/284710d2-e9ae-11e6-8cb8-b18a9cb2cec5.png" width="40%" height="40%">
 
-When the message "behavior downloaded" is displayed it's finish.
+<b>When the message "behavior downloaded" is displayed it's finish.</b>
 
 Congratulations, you downloaded a behavior.
 
 ### 4. Import a behavior
 
-You can importe a behavior, which is on the smartphone.
+You can importe a behavior, which is on the smartphone. The behavior need to be compiled. You can download a behavior for a computer and put in the smarphone for importing it manually.
 
-Click on the upper left corner to display the menu.
+<b>Click on the upper left corner to display the menu.</b>
 
 <img src="https://cloud.githubusercontent.com/assets/13098048/22574211/d7728524-e9ad-11e6-8542-546a2b9ca00c.png" width="40%" height="40%">
 
-Click on the button "import" and you will show the file explorer.
+<b>Click on the button "import" and you will show the file explorer.</b>
 
 
 <img src="https://cloud.githubusercontent.com/assets/13098048/22574112/29a6abb4-e9ad-11e6-9f5e-7da029ee109e.png" width="40%" height="40%">
 
-Click on a folder to open it and perform a long click on a file to download it.
+<b>Click on a folder to open it and perform a long click on a file to download it.</b>
 
 <img src="https://cloud.githubusercontent.com/assets/13098048/22574268/41c62f2a-e9ae-11e6-93ce-97ce56da4367.png" width="40%" height="40%">
 
 ### 5. Remove a behavior
 
-Click on the upper left corner to display the menu.
+You can manage your downloaded and imported behaviors. You can delete some behavior if you want it.
+
+<b>Click on the upper left corner to display the menu.</b>
 
 
 <img src="https://cloud.githubusercontent.com/assets/13098048/22574211/d7728524-e9ad-11e6-8542-546a2b9ca00c.png" width="40%" height="40%">
 
-Click on the button "delete" and a dialog box will be shown for choosing a behavior.
+<b>Click on the button "delete" and a dialog box will be shown for choosing a behavior.</b>
 
 <img src="https://cloud.githubusercontent.com/assets/13098048/22574112/29a6abb4-e9ad-11e6-9f5e-7da029ee109e.png" width="40%" height="40%">
 
-Click on the behavior that you want to delete.
+<b>Click on the behavior that you want to delete.</b>
 
 
 <img src="https://cloud.githubusercontent.com/assets/13098048/22574158/7f2ad6aa-e9ad-11e6-857f-31458728ad99.png" width="40%" height="40%">
 
-After that the behavior will be deleted
+<b>After that the behavior will be deleted</b>
 
 ### 6. Share on RobHub
 
-Click on the upper left corner to display the menu.
+The application can allow to reach RobApp. You can use QRCode to be redirected to the social network. You will reach the page with the browser.
+
+<b>Click on the upper left corner to display the menu.</b>
 
 <img src="https://cloud.githubusercontent.com/assets/13098048/22574211/d7728524-e9ad-11e6-8542-546a2b9ca00c.png" width="40%" height="40%">
 
-Click on the button share and the QRCode will be displayed. 
+<b>Click on the button share and the QRCode will be displayed. </b>
 
 
 <img src="https://cloud.githubusercontent.com/assets/13098048/22574112/29a6abb4-e9ad-11e6-9f5e-7da029ee109e.png" width="40%" height="40%">
 
-If you scan the QRCode you will be redirected on RobHub. You will reach the page of the selected behavior.
+<b>If you scan the QRCode you will be redirected on RobHub. You will reach the page of the selected behavior.</b>
 
 <img src="https://cloud.githubusercontent.com/assets/13098048/22574146/6a5d18b4-e9ad-11e6-9153-4561ac528567.png" width="40%" height="40%">
 
-
+<br>
+It was the last part of this guide.
 You know how to use the application, Congratulations. We hope you will enjoy your experience.
